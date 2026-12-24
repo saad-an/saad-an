@@ -1,6 +1,6 @@
 # Saad Ansari
 > **he/him**\
-> **<!-- s -->21 yrs, 11 mos, 1 day<!-- e -->**\
+> **<!-- s -->21 yrs, 11 mos, 2 days<!-- e -->**\
 > **Mumbai, India**\
 > **will update soon**
 ---
